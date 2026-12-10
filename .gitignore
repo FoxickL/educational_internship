@@ -1,0 +1,4 @@
+node_modules/
+*.log
+cluster-project*.zip
+.env

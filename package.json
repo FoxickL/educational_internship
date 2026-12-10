@@ -1,0 +1,12 @@
+{
+  "name": "bare-metal-app-cluster",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small Node.js cluster controller, host agent, and sample workload without containers or a database.",
+  "scripts": {
+    "controller": "node src/controller.js",
+    "agent": "node src/agent.js",
+    "workload": "node src/workload.js"
+  },
+  "engines": { "node": ">=18" }
+}
